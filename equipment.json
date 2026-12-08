@@ -1,0 +1,52 @@
+[
+  {
+    "Id": 2,
+    "Title": "Tom_Perl 1968 POOPS",
+    "Category": "PS5",
+    "SerialNumber": "ISYP",
+    "PricePerDay": 321242,
+    "IsRented": false,
+    "Renter": "",
+    "RentalDays": 0
+  },
+  {
+    "Id": 3,
+    "Title": "sadwqws",
+    "Category": "Vqwetvg",
+    "SerialNumber": "gdfwR-001",
+    "PricePerDay": 4562,
+    "IsRented": false,
+    "Renter": "vgpk",
+    "RentalDays": 2
+  },
+  {
+    "Id": 4,
+    "Title": "bk",
+    "Category": "PK",
+    "SerialNumber": "9600GTx",
+    "PricePerDay": 12552,
+    "IsRented": true,
+    "Renter": "sasewq",
+    "RentalDays": 5
+  },
+  {
+    "Id": 5,
+    "Title": "GTA VI",
+    "Category": "PS5",
+    "SerialNumber": "ISYP",
+    "PricePerDay": 321242,
+    "IsRented": false,
+    "Renter": "",
+    "RentalDays": 0
+  },
+  {
+    "Id": 6,
+    "Title": "POOPS",
+    "Category": "toilet",
+    "SerialNumber": "fsawq",
+    "PricePerDay": 321242,
+    "IsRented": false,
+    "Renter": "",
+    "RentalDays": 0
+  }
+]
